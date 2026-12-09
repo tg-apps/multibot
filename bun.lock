@@ -6,7 +6,7 @@
       "dependencies": {
         "@grammyjs/runner": "2.0.3",
         "grammy": "1.46.0",
-        "picocalc": "0.0.4",
+        "picocalc": "0.1.0",
       },
       "devDependencies": {
         "@gameroman/config": "0.3.0",
@@ -159,7 +159,7 @@
 
     "abort-controller": ["abort-controller@3.0.0", "", { "dependencies": { "event-target-shim": "^5.0.0" } }, "sha512-h8lQ8tacZYnR3vNQTgibj+tODHI5/+l06Au2Pcriv/Gmet0eaj4TwWH41sO9wnHDiQsEj19q0drzdWdeAHtweg=="],
 
-    "bigint.bitlength": ["bigint.bitlength@0.2.0", "", {}, "sha512-ZwgOg11V4h5zDx1zExdTGIlV2iOvIO/7524WUSyKGjK86dOReAIZ4LWgKHXmjNrjqPchJjKRNMNSxojRQW6WPw=="],
+    "bigint.bitlength": ["bigint.bitlength@0.3.0", "", {}, "sha512-z7OQvZ3iQo1PoBhqaHOR8F/wvfP5NIOdqMKbwFUaj5k6E1RLO4ph98WXJokOj5zUuL2DVuyhZ71VVFle+QC6VQ=="],
 
     "bun-types": ["bun-types@1.4.4", "", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-yjrJh5oGX7mMPKGd19YXyIjmEuj4G4zNC30bs7PM9Az7NQ3ndF3j6hbeRdvJTRQEhJ/FYQwW0a2moweEi2hMxQ=="],
 
@@ -179,7 +179,7 @@
 
     "oxlint-tsgolint": ["oxlint-tsgolint@7.0.2005", "", { "optionalDependencies": { "@oxlint-tsgolint/darwin-arm64": "7.0.2005", "@oxlint-tsgolint/darwin-x64": "7.0.2005", "@oxlint-tsgolint/linux-arm64": "7.0.2005", "@oxlint-tsgolint/linux-x64": "7.0.2005", "@oxlint-tsgolint/win32-arm64": "7.0.2005", "@oxlint-tsgolint/win32-x64": "7.0.2005" }, "bin": { "tsgolint": "./bin/tsgolint.js" } }, "sha512-6ccPGu4u4J9bwYPHXBFPee3RZrX3BboRdU7k14zRDDB1lvN3O7J/vPRFdaEfa1+CWx4xnQQOp4ctoaF66oO0uw=="],
 
-    "picocalc": ["picocalc@0.0.4", "", { "dependencies": { "bigint.bitlength": "0.2.0" } }, "sha512-juVnswXVv0OGMOF8kQWoZi2uxLUkHj9fmKLoRBeIuHTHHAgRJplEW2d6i16xwf5JuX/TcybJAQ10xlJ/JZy/UQ=="],
+    "picocalc": ["picocalc@0.1.0", "", { "dependencies": { "bigint.bitlength": "0.3.0" } }, "sha512-YdWJbM8BwnNj8AzDLrMZBVnI07GMC7jUkPyfZ9BP8MwC3bP45oG/EFnluFrbmDYGIkg9wfeUdQQJvG10DfS/Hw=="],
 
     "tinypool": ["tinypool@2.2.0", "", {}, "sha512-jBrmx4lYmaC9k/mgPbylxs7kBUxHtD8256up+HjLaDFfXScKJQyil+SWXSvhAtT7XHo+yTVlpB81PGmHP8oLSQ=="],
 
